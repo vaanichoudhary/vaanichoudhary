@@ -12,8 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/vani-khaiwal"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:vaani.codes@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/vani-khaiwal-917aa1297/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://leetcode.com/u/vani_khaiwal/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+  <a href="mailto:vanichaudhary0150@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://img.shields.io/badge/Open%20to-AI%20Developer%20Roles-22c55e?style=for-the-badge" alt="Open to work"/>
   <img src="https://komarev.com/ghpvc/?username=vaanichoudhary&label=Profile%20Views&color=8b5cf6&style=for-the-badge" alt="Profile views"/>
 </p>
@@ -35,18 +36,6 @@ I'm strong in REST API design, concurrency control and database optimisation, an
   <img src="https://img.shields.io/badge/IBM-Certified%20in%20Generative%20AI-052FAD?style=flat-square&logo=ibm&logoColor=white" alt="IBM Generative AI"/>
   <img src="https://img.shields.io/badge/IBM-Certified%20in%20AI%20Agents-052FAD?style=flat-square&logo=ibm&logoColor=white" alt="IBM AI Agents"/>
 </p>
-
----
-
-## ⚡ Impact in Numbers
-
-<div align="center">
-
-| **0** | **100** | **82** | **~40–50%** | **3+** |
-|:-:|:-:|:-:|:-:|:-:|
-| double-bookings | concurrent requests,<br>race-condition-free | pytest tests | faster content<br>production | platforms<br>automated |
-
-</div>
 
 ---
 
@@ -177,12 +166,7 @@ I'm strong in REST API design, concurrency control and database optimisation, an
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=vaanichoudhary&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaanichoudhary&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
+## 📊 GitHub Activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=vaanichoudhary&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
@@ -191,8 +175,13 @@ I'm strong in REST API design, concurrency control and database optimisation, an
 ---
 
 <p align="center">
-  <i>"I like my queries indexed and my race conditions nonexistent."</i> 😉<br><br>
-  <a href="mailto:vaani.codes@gmail.com"><b>Let's build something intelligent together →</b></a>
+  Open to AI-focused Developer roles. Reach me on LinkedIn, LeetCode or email.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/vani-khaiwal-917aa1297/"><img src="https://img.shields.io/badge/LinkedIn-Vani_Khaiwal-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:vanichaudhary0150@gmail.com"><img src="https://img.shields.io/badge/Email-vanichaudhary0150@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://leetcode.com/u/vani_khaiwal/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,50%:6d28d9,100%:0f172a&height=110&section=footer" width="100%" alt=""/>
