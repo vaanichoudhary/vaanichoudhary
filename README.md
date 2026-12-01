@@ -1,182 +1,137 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0a1f,50%:7c3aed,100%:ec4899&height=190&section=header&text=Vani%20Khaiwal&fontSize=54&fontColor=ffffff&fontAlignY=42&animation=fadeIn" width="100%" alt="Vani Khaiwal"/>
+# Vani Khaiwal
 
-<a href="https://github.com/vaanichoudhary">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=800&color=F472B6&center=true&vCenter=true&width=620&height=40&lines=headphones+on.+bugs+off.+%F0%9F%8E%A7;I+make+LLMs+stop+hallucinating+%F0%9F%A7%A0;race+conditions+fear+me+%F0%9F%98%8C;backend+%C3%97+generative+AI+%C3%97+good+taste" alt="typing animation"/>
-</a>
+### Software Development Engineer · Full-Stack & Generative AI
+
+Building scalable backend systems and production-grade AI products.
 
 <br>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=a78bfa)](https://www.linkedin.com/in/vani-khaiwal)
-[![Email](https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=f472b6)](mailto:vaani.codes@gmail.com)
-[![Open to work](https://img.shields.io/badge/open_to-AI_developer_roles-0f172a?style=for-the-badge&logo=statuspage&logoColor=4ade80)](mailto:vaani.codes@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vani-khaiwal)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vaani.codes@gmail.com)
+[![Open to Work](https://img.shields.io/badge/Open_to-AI_Developer_Roles-16A34A?style=for-the-badge)](mailto:vaani.codes@gmail.com)
 
 </div>
 
-<br>
+---
 
-## 🎧 who is she?
+## About
 
-```python
-class Vani:
-    role      = "Software Development Engineer"
-    focus     = ["Full-Stack", "Generative AI", "Backend Systems"]
-    shipping  = "healthcare platforms (HMS & RCM) @ IUI Solutions"
-    certified = ["IBM Generative AI", "IBM AI Agents"]
-    superpower = "making systems stay correct under pressure"
-    soundtrack = "lofi beats, clean schemas, zero race conditions"
-    open_to    = "AI-focused developer roles"
+Software Development Engineer who builds **scalable backend and full-stack systems** with Python, FastAPI, Node.js, React and PostgreSQL, with hands-on **Generative AI** experience in LLMs, RAG, LangChain and vector search. I'm strong in REST API design, concurrency control and database optimisation.
 
-    def say_hi(self):
-        return "Let's build something intelligent. 🎧✨"
-```
-
-<br>
-
-## 💅 flex zone
+- **Healthcare engineering:** shipping Hospital Management (HMS) and Revenue Cycle Management (RCM) platforms at IUI Solutions, with billing, patient consent and tamper-proof audit trails for sensitive clinical and financial data.
+- **Generative AI:** RAG pipelines with reranking, conversational memory and AI agents, built to reduce hallucinations.
+- **Reliability-minded:** idempotent APIs, transactional outbox, row-level locking and thorough automated testing.
+- **Looking for:** AI-focused Developer roles building scalable, intelligent products.
 
 <div align="center">
 
-| **0** | **100** | **82** | **~40–50%** |
-|:-:|:-:|:-:|:-:|
-| double-bookings | concurrent requests,<br>race-condition-free | pytest tests | less content<br>production time |
+![IBM Generative AI](https://img.shields.io/badge/IBM-Certified_in_Generative_AI-052FAD?style=flat&logo=ibm&logoColor=white)
+![IBM AI Agents](https://img.shields.io/badge/IBM-Certified_in_AI_Agents-052FAD?style=flat&logo=ibm&logoColor=white)
 
 </div>
 
-<br>
+---
 
-## 🗂️ career, `git log` style
+## Impact
 
-```text
-$ git log --career --oneline
+<div align="center">
 
-● now        SDE @ IUI Solutions          HMS + RCM platforms · billing · consent · tamper-proof audit trails
-● Jan 2026   Web & AI Automation @ Neeti  n8n + LLM workflows · ~40–50% faster content production
-● Jun 2025   SDE Intern @ Notus           React · Node · PostgreSQL · schemas · REST APIs
-● 2023–26    BCA @ Vidya Institute, Meerut
-```
+| **0** | **100** | **82** | **40–50%** | **3+** |
+|:-:|:-:|:-:|:-:|:-:|
+| double-bookings | concurrent requests<br>handled race-free | pytest tests | faster content<br>production | platforms<br>automated |
 
-<details>
-<summary><b>💼 what I actually do at IUI Solutions</b></summary>
-<br>
+</div>
 
-- Architected production-grade **billing, patient consent and audit modules** for a Hospital Information Management System handling sensitive clinical and financial data.
-- Integrated **MinIO (S3-compatible)** storage with access-controlled upload and retrieval of patient records.
-- Engineered **tamper-proof audit trails** capturing every access and change to patient data.
-- Built, tested and deployed **REST APIs across HMS and RCM systems**, shipping multiple client platforms to production.
+---
 
-</details>
+## Experience
 
-<br>
+| Role | Company | Duration | Highlights |
+|:--|:--|:--|:--|
+| **Software Development Engineer** | IUI Solutions | Jul 2026 – Present | HMS / RCM backends; billing, patient consent and audit modules; MinIO document storage; compliance-grade audit trails; multiple client platforms shipped to production |
+| **Web Developer & AI Automation Associate** | The Neeti House | Jan 2026 – Jul 2026 | n8n + LLM workflow automation (~40–50% faster production); client websites built end-to-end; funnel analytics and weekly growth reports |
+| **Software Development Engineer Intern** | Notus | Jun 2025 – Dec 2025 | Full-stack modules in React, Node.js and PostgreSQL; schema and REST API design that improved data retrieval; production bug resolution via log analysis |
 
-## ✨ things I've built
+**Education:** Bachelor of Computer Applications (BCA), Vidya Institute of Creative Teaching, Meerut · 2023 – 2026
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧠 HybridRAG-AI</h3>
-      <p><i>An assistant that actually reads before it answers.</i></p>
-      <ul>
-        <li>Answers grounded in <b>your own documents</b> to cut hallucinations</li>
-        <li>Two-stage retrieval: <b>ChromaDB</b> + <b>Cohere cross-encoder reranking</b></li>
-        <li>Multi-turn memory with <b>LangChain</b>, streamed live on <b>Groq</b></li>
-        <li><b>JWT auth</b>, persistent history on Neon Postgres</li>
-      </ul>
-      <p><code>Python</code> <code>FastAPI</code> <code>LangChain</code> <code>ChromaDB</code> <code>Next.js</code></p>
-      <a href="https://github.com/vaanichoudhary/HybridRAG-AI"><b>→ see the repo</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎟️ Seat-lock</h3>
-      <p><i>100 people, 1 seat, 0 drama.</i></p>
-      <ul>
-        <li><b>Zero double-bookings</b> across 100 concurrent requests via <code>FOR UPDATE SKIP LOCKED</code></li>
-        <li>TTL seat holds that auto-release with background workers</li>
-        <li><b>Idempotent payment APIs</b>, so nobody gets charged twice</li>
-        <li><b>Transactional outbox</b>, 3-tier RBAC, <b>82 pytest tests</b></li>
-      </ul>
-      <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Docker</code> <code>pytest</code></p>
-      <a href="https://github.com/vaanichoudhary/Seat-lock"><b>→ see the repo</b></a>
-    </td>
-  </tr>
-</table>
+---
 
-<br>
+## Featured Work
 
-## 🛠️ my toolkit
+| Project | Stack | Highlights |
+|:--|:--|:--|
+| [**HybridRAG-AI**](https://github.com/vaanichoudhary/HybridRAG-AI)<br>Conversational RAG assistant with memory | Python, FastAPI, LangChain, ChromaDB, Next.js, Groq | Two-stage retrieval with Cohere cross-encoder reranking; answers grounded in user documents to minimise hallucinations; stateful multi-turn chat; real-time token streaming; JWT auth |
+| [**Seat-lock**](https://github.com/vaanichoudhary/Seat-lock)<br>High-concurrency event ticketing engine | Python, FastAPI, PostgreSQL, Docker, pytest | **Zero double-bookings across 100 concurrent requests** with row-level locking; TTL seat holds; idempotent payment APIs; transactional outbox; 3-tier RBAC; 82 tests |
+| **HMS / RCM Platforms**<br>Healthcare backend systems | FastAPI, PostgreSQL, MinIO | Billing, consent and audit modules for sensitive patient and financial data; access-controlled document storage; full access-and-change traceability |
 
-<p>
-  <img src="https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=a78bfa"/>
-  <img src="https://img.shields.io/badge/JavaScript-0f172a?style=flat-square&logo=javascript&logoColor=f472b6"/>
-  <img src="https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=a78bfa"/>
-  <img src="https://img.shields.io/badge/SQL-0f172a?style=flat-square&logo=postgresql&logoColor=f472b6"/>
-</p>
+---
 
-**backend**
-<p>
-  <img src="https://img.shields.io/badge/FastAPI-0f172a?style=flat-square&logo=fastapi&logoColor=a78bfa"/>
-  <img src="https://img.shields.io/badge/Node.js-0f172a?style=flat-square&logo=nodedotjs&logoColor=f472b6"/>
-  <img src="https://img.shields.io/badge/Express-0f172a?style=flat-square&logo=express&logoColor=a78bfa"/>
-  <img src="https://img.shields.io/badge/Celery-0f172a?style=flat-square&logo=celery&logoColor=f472b6"/>
-  <img src="https://img.shields.io/badge/WebSockets-0f172a?style=flat-square&logo=socketdotio&logoColor=a78bfa"/>
-  <img src="https://img.shields.io/badge/JWT_/_OAuth2-0f172a?style=flat-square&logo=jsonwebtokens&logoColor=f472b6"/>
-</p>
+## Tech Stack
 
-**frontend**
-<p>
-  <img src="https://img.shields.io/badge/React-0f172a?style=flat-square&logo=react&logoColor=a78bfa"/>
-  <img src="https://img.shields.io/badge/Next.js-0f172a?style=flat-square&logo=nextdotjs&logoColor=f472b6"/>
-  <img src="https://img.shields.io/badge/Redux-0f172a?style=flat-square&logo=redux&logoColor=a78bfa"/>
-  <img src="https://img.shields.io/badge/Tailwind-0f172a?style=flat-square&logo=tailwindcss&logoColor=f472b6"/>
-</p>
+**Languages**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 
-**generative AI**
-<p>
-  <img src="https://img.shields.io/badge/LangChain-0f172a?style=flat-square&logo=langchain&logoColor=a78bfa"/>
-  <img src="https://img.shields.io/badge/LangGraph-0f172a?style=flat-square&logo=langchain&logoColor=f472b6"/>
-  <img src="https://img.shields.io/badge/OpenAI_API-0f172a?style=flat-square&logo=openai&logoColor=a78bfa"/>
-  <img src="https://img.shields.io/badge/ChromaDB-0f172a?style=flat-square&logoColor=f472b6"/>
-  <img src="https://img.shields.io/badge/RAG-0f172a?style=flat-square&logoColor=a78bfa"/>
-  <img src="https://img.shields.io/badge/AI_Agents-0f172a?style=flat-square&logoColor=f472b6"/>
-  <img src="https://img.shields.io/badge/n8n-0f172a?style=flat-square&logo=n8n&logoColor=a78bfa"/>
-</p>
+**Backend**<br>
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=flat&logo=celery&logoColor=white)
+![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat&logo=socketdotio&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT_/_OAuth2-000000?style=flat&logo=jsonwebtokens&logoColor=white)
 
-**data & cloud**
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-0f172a?style=flat-square&logo=postgresql&logoColor=a78bfa"/>
-  <img src="https://img.shields.io/badge/MongoDB-0f172a?style=flat-square&logo=mongodb&logoColor=f472b6"/>
-  <img src="https://img.shields.io/badge/Redis-0f172a?style=flat-square&logo=redis&logoColor=a78bfa"/>
-  <img src="https://img.shields.io/badge/Docker-0f172a?style=flat-square&logo=docker&logoColor=f472b6"/>
-  <img src="https://img.shields.io/badge/AWS_EC2_/_S3-0f172a?style=flat-square&logo=amazonwebservices&logoColor=a78bfa"/>
-  <img src="https://img.shields.io/badge/MinIO-0f172a?style=flat-square&logo=minio&logoColor=f472b6"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-0f172a?style=flat-square&logo=githubactions&logoColor=a78bfa"/>
-  <img src="https://img.shields.io/badge/Git-0f172a?style=flat-square&logo=git&logoColor=f472b6"/>
-</p>
+**Frontend**<br>
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat&logo=redux&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 
-**system design**<br>
+**Generative AI**<br>
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat&logo=openai&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat)
+![RAG](https://img.shields.io/badge/RAG-6D28D9?style=flat)
+![AI Agents](https://img.shields.io/badge/AI_Agents-DB2777?style=flat)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
+
+**Data & Cloud**<br>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS_EC2_/_S3-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=flat&logo=minio&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+**System Design**<br>
 `Concurrency Control` `Caching` `Idempotent APIs` `Transactional Outbox` `Distributed Systems` `Microservices` `RBAC` `DSA` `OOP` `DBMS`
 
-<br>
+---
 
-## 📈 the receipts
+## GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=vaanichoudhary&show_icons=true&theme=synthwave&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaanichoudhary&layout=compact&theme=synthwave&hide_border=true" alt="Top languages"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=vaanichoudhary&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaanichoudhary&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=vaanichoudhary&theme=synthwave&hide_border=true" alt="GitHub streak"/>
+  <img src="https://streak-stats.demolab.com/?user=vaanichoudhary&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
+
+---
 
 <div align="center">
 
-<br>
+**Open to AI-focused Developer roles. Let's talk about building something intelligent.**
 
-*"I like my queries indexed and my race conditions nonexistent."* 😉
-
-**Got something intelligent to build? [Say hi →](mailto:vaani.codes@gmail.com)**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,50%:7c3aed,100%:0f0a1f&height=110&section=footer" width="100%" alt=""/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vani_Khaiwal-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vani-khaiwal)
+[![Email](https://img.shields.io/badge/Email-vaani.codes@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:vaani.codes@gmail.com)
 
 </div>
